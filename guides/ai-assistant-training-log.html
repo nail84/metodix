@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How personal trainers can log client workouts with Claude or ChatGPT — Metodix</title>
+<meta name="description" content="Tell your AI assistant what happened in the gym and it logs the session for the right client, plans the next one from history and answers progress questions. A step-by-step guide for personal trainers.">
+<link rel="canonical" href="https://metodix.app/guides/ai-assistant-training-log.html">
+<link rel="icon" type="image/png" href="/icon-128.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Metodix">
+<meta property="og:url" content="https://metodix.app/guides/ai-assistant-training-log.html">
+<meta property="og:title" content="Log client workouts by talking to Claude or ChatGPT">
+<meta property="og:description" content="A guide for personal trainers: connect a training log to your AI assistant and stop typing sets into spreadsheets.">
+<meta property="og:image" content="https://metodix.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How personal trainers can log client workouts with Claude or ChatGPT","datePublished":"2026-12-22","author":{"@type":"Organization","name":"Metodix","url":"https://metodix.app/"},"publisher":{"@type":"Organization","name":"Metodix","logo":{"@type":"ImageObject","url":"https://metodix.app/icon-512.png"}},"image":"https://metodix.app/og.png","mainEntityOfPage":"https://metodix.app/guides/ai-assistant-training-log.html"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#12121f;--panel:#1a1a2e;--card:#252538;--line:#353548;--text:#f0f0f8;--muted:#9090a8;--accent:#F97316;--display:'Unbounded',sans-serif;--body:'Manrope',sans-serif;--mono:'JetBrains Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:32px 22px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+.brand{font-family:var(--display);font-weight:700;color:var(--text);font-size:18px}
+h1{font-family:var(--display);font-size:clamp(28px,5vw,40px);line-height:1.2;margin-bottom:18px}
+h2{font-family:var(--display);font-size:22px;line-height:1.3;margin:44px 0 14px}
+p,li{color:#d8d8e6}
+p{margin-bottom:16px}
+.lead{font-size:20px;color:var(--text)}
+.meta{color:var(--muted);font-size:14px;margin-bottom:32px}
+a{color:var(--accent)}
+ol,ul{margin:0 0 18px 22px}
+li{margin-bottom:8px}
+.say{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;font-family:var(--mono);font-size:15px}
+.say b{color:var(--accent);margin-right:8px}
+.reply{color:var(--muted);font-size:15px;margin:-2px 0 18px 18px}
+code{font-family:var(--mono);background:var(--card);padding:2px 7px;border-radius:6px;font-size:15px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:28px 0}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;margin:6px 10px 6px 0}
+.cta.alt{background:transparent;border:1px solid var(--line);color:var(--text)}
+footer{color:var(--muted);font-size:14px;margin-top:56px;border-top:1px solid var(--line);padding-top:20px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<nav><a class="brand" href="/?lang=en">Metodix</a><a href="/?lang=en">Training log for personal trainers →</a></nav>
+
+<h1>How personal trainers can log client workouts with Claude or ChatGPT</h1>
+<p class="meta">Metodix team · December 22, 2026 · 5 min read</p>
+
+<p class="lead">Most trainers already know their sessions by heart. The hard part is writing them down: sets, reps and weights for every client, every day, between sessions. An AI assistant connected to your training log turns that into one sentence.</p>
+
+<h2>The problem with notes, spreadsheets and generic chat</h2>
+<p>Paper and notes apps are fast in the gym, but you can’t ask them “what was Maria squatting a month ago?”. Spreadsheets can answer that, but filling them in on a phone between clients is slow, so they fall behind. And if you just paste workouts into a chat with ChatGPT or Claude, the history lives in a conversation: it gets lost, it’s mixed with everything else, and the assistant can’t reliably find last month’s numbers.</p>
+<p>The fix is to give the assistant a proper training log it can read and write: clients, exercises, programs and sessions stored in one place, with the assistant doing the typing.</p>
+
+<h2>What it looks like in practice</h2>
+<p>With Metodix connected, you write (or dictate) what happened, the way you’d tell a colleague:</p>
+<div class="say"><b>›</b>Maria today: squat 3×8 at 60, leg press 3×12 at 120</div>
+<p class="reply">The assistant finds Maria and both exercises, checks her history and logs the session.</p>
+<div class="say"><b>›</b>Plan Thursday for Dan like last time, +2.5 kg on bench</div>
+<p class="reply">It opens Dan’s last workout, copies it into a plan for Thursday and bumps the bench press.</p>
+<div class="say"><b>›</b>How much was Maria squatting a month ago?</div>
+<p class="reply">It reads the exercise history and answers with real numbers, not a guess.</p>
+<div class="say"><b>›</b>Here are my clients and my program from Excel — move everything into Metodix and assign the program to Maria</div>
+<p class="reply">It creates the clients, builds the program and assigns it. Moving in from a spreadsheet takes one message.</p>
+
+<p>Everything lands in the Metodix app too, so in the gym you can also log sets by tapping, check a client’s progress chart or show them their calendar.</p>
+
+<h2>How to connect it (about two minutes)</h2>
+<div class="box">
+<p><b>Claude</b> (claude.ai, desktop or mobile)</p>
+<ol>
+<li>Open <a href="https://claude.ai/plugins/id/plugin_01FkhZXWjCJWzW8ABjHhEw5m?via=directory" rel="noopener">Metodix in the Claude directory</a> and connect it.</li>
+<li>Sign in to Metodix, or create a free account right on that page. You don’t need to install the app first.</li>
+<li>Press Allow. That’s it: start a new chat and tell Claude about your session.</li>
+</ol>
+<p style="margin-top:18px"><b>ChatGPT and other assistants that support MCP connectors</b></p>
+<ol>
+<li>Open connector (app) settings and add a custom connector with this address: <code>https://mcp.metodix.app</code></li>
+<li>Sign in or sign up on the page that opens and press Allow.</li>
+</ol>
+<p style="margin-bottom:0">You can revoke access at any time in the app: Settings → Agents.</p>
+</div>
+
+<h2>What the assistant can and can’t do</h2>
+<ul>
+<li><b>Can:</b> find and add clients, find and create exercises, log completed workouts, plan and edit upcoming workouts, create programs and assign them, read a client’s history and progress on any exercise.</li>
+<li><b>Can’t:</b> delete clients or past workouts. The assistant adds and edits; anything destructive stays with you in the app.</li>
+<li>It works only with your own data. Each trainer signs in with their own account, and access is granted per assistant.</li>
+</ul>
+
+<h2>Tips</h2>
+<ul>
+<li>Use the names you already use for clients and exercises. The assistant matches them against your log.</li>
+<li>Dictate after the session, not during it. One message per client is enough.</li>
+<li>Ask for comparisons, not just logs: “Is Dan’s bench going up over the last 6 weeks?” is where a log with history pays off.</li>
+<li>Planning works best from history: “same as last Monday, but swap leg press for lunges”.</li>
+</ul>
+
+<h2>Try it</h2>
+<p>Metodix is free. Use it on Android, in the browser or inside Telegram, with or without an AI assistant.</p>
+<a class="cta" href="https://claude.ai/plugins/id/plugin_01FkhZXWjCJWzW8ABjHhEw5m?via=directory" rel="noopener">Connect to Claude</a>
+<a class="cta alt" href="https://app.metodix.app/">Open in the browser</a>
+<a class="cta alt" href="https://play.google.com/store/apps/details?id=com.fittrainer.app&amp;referrer=utm_source%3Dmetodix.app%26utm_medium%3Dguide">Google Play</a>
+
+<footer>Questions or feedback: <a href="mailto:support@metodix.app">support@metodix.app</a> · <a href="/privacy-policy.html">Privacy</a> · <a href="/terms-of-service.html">Terms</a></footer>
+</main>
+<script>
+// Анонимный счётчик визитов и кликов (PostHog EU, без cookie и профилей; боты без JS не считаются)
+(function () {
+  var KEY = 'phc_rqdJSRcU4MwmupKfEEoRBbUb93ZpHsPWSeAcVXzXUfCV';
+  var id = 'site-' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+  var qs = new URLSearchParams(location.search);
+  function send(event, props) {
+    var p = { distinct_id: id, $process_person_profile: false, $current_url: location.href,
+      $referrer: document.referrer || '$direct', lang: document.documentElement.lang };
+    ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (qs.get(k)) p[k] = qs.get(k); });
+    for (var k in props) p[k] = props[k];
+    var body = JSON.stringify({ api_key: KEY, event: event, properties: p, timestamp: new Date().toISOString() });
+    try { if (navigator.sendBeacon && navigator.sendBeacon('https://eu.i.posthog.com/capture/', new Blob([body], { type: 'text/plain' }))) return; } catch (e) {}
+    try { fetch('https://eu.i.posthog.com/capture/', { method: 'POST', body: body, keepalive: true }); } catch (e) {}
+  }
+  send('$pageview', { site: 'guide' });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href');
+    var target = h.indexOf('play.google.com') >= 0 ? 'google_play' : h.indexOf('claude.ai') >= 0 ? 'claude_connector' :
+      h.indexOf('t.me/') >= 0 ? 'telegram' : h.indexOf('app.metodix.app') >= 0 ? 'web_app' : null;
+    if (target) send('landing_cta_clicked', { site: 'guide', target: target });
+  });
+})();
+</script>
+</body>
+</html>
